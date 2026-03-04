@@ -1,0 +1,21 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Windows
+Thumbs.db
+
+# --- sqlite: 提交主库，但忽略运行时文件 ---
+# 你要提交 vna.db（或你的主库名），就不要忽略 *.db
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# 如果你的主库叫 vna（没扩展名）且你要提交它：不要忽略 vna
+# 只忽略对应运行时文件（如果存在）
+vna.db-wal
+vna.db-shm
